@@ -1,1 +1,20 @@
+:root{--aspal:#20272e;--kuning:#f2b705;--abu:#eef0f2;--putih:#fff;--teks:#1d2228;--merah:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:var(--abu);color:var(--teks);line-height:1.6}
+header{background:var(--aspal);border-bottom:6px solid var(--kuning)}
+nav{max-width:960px;margin:auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+nav strong{color:var(--kuning);margin-right:auto;font-size:1.25rem}
+nav a{color:var(--putih);text-decoration:none}
+nav a[aria-current]{border-bottom:2px solid var(--kuning)}
+main{max-width:960px;margin:auto;padding:24px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card,form{background:var(--putih);padding:18px;border-radius:6px;border-left:5px solid var(--kuning)}
+label{display:block;font-weight:600;margin-top:12px}
+input,select,textarea{width:100%;padding:10px;font:inherit;border:1px solid #9aa3ad;border-radius:4px}
+button,.tombol{display:inline-block;margin-top:12px;padding:10px 18px;border:0;border-radius:4px;background:var(--kuning);color:var(--aspal);font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+button.hapus{background:var(--merah);color:#fff}
+.error{color:var(--merah);display:block;min-height:1.2em}
+.booking{margin-top:12px}
+:focus-visible{outline:3px solid #1667d9}
+@media(max-width:520px){nav strong{width:100%}button{width:100%}}
 
