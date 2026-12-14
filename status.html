@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Status | Bengkel Motor Jaya</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="status">
+  <header>
+    <nav>
+      <strong>Bengkel Motor Jaya</strong>
+      <a href="index.html">Layanan</a>
+      <a href="booking.html">Booking</a>
+      <a href="status.html">Status Servis</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Status servis</h1>
+    <section id="ringkasan" class="grid" aria-label="Ringkasan"></section>
+    <label for="cari">Cari nama atau nomor polisi</label>
+    <input id="cari" type="search">
+    <label for="filter">Filter status</label>
+    <select id="filter"><option value="">Semua</option></select>
+    <section id="daftarBooking" aria-live="polite"></section>
+  </main>
+  <footer><main><small>Buka Senin–Sabtu, 08.00–16.00</small></main></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
